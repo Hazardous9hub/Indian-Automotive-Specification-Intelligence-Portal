@@ -95,7 +95,7 @@ Selecting any vehicle in Tableau automatically passes URL parameters to the embe
 
 ## 📊 Tableau Dashboards Walkthrough
 
-The workbook (`tableau/Vehicle_Specification_Master_Dashboard.twbx`) contains two production dashboards:
+The workbook (`tableau files/VEHICLE_SPECIFICATION_MASTER_DASHBOARD.twbx`) contains two production dashboards:
 
 ### Dashboard 1: Master Specification Cockpit (`INTERACTIVE SPECS DETAILS`)
 - **Executive KPIs**: Active fleet count (30 models across 16 OEMs), segment median price, fleet average horsepower, and 5-star NCAP safety rate.
@@ -149,7 +149,7 @@ Indian-Automotive-Specification-Intelligence-Portal/
 ├── docs/                    # Documentation, screenshots & technical dossier
 │   └── screenshots/         # 5 verified project screenshots
 ├── scripts/                 # Data calibration, image optimization & sync scripts
-├── tableau/                 # Packaged Tableau workbook (.twbx) & raw XML (.twb)
+├── tableau files/           # Packaged Tableau workbook (.twbx) & raw XML (.twb)
 ├── index.html               # Standalone web portal & embedded showroom
 ├── LICENSE                  # MIT License
 └── README.md                # Repository documentation
@@ -173,7 +173,7 @@ Open `http://localhost:8000/index.html` in your browser.
 Test parameter routing: `http://localhost:8000/index.html?brand=Tata&model=Nexon%20EV&fuel=Electric`
 
 ### Open the Tableau Workbook
-1. Open `tableau/Vehicle_Specification_Master_Dashboard.twbx` in **Tableau Desktop** or **Tableau Public**.
+1. Open `tableau files/VEHICLE_SPECIFICATION_MASTER_DASHBOARD.twbx` in **Tableau Desktop** or **Tableau Public**.
 2. *(Optional)* To view custom vehicle shapes locally, place vehicle PNGs in:  
    `Documents\My Tableau Repository\Shapes\Indian_Vehicles\`.
 
